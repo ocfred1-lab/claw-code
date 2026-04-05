@@ -1,0 +1,2 @@
+{"created_at_ms":1775360447016,"session_id":"session-1775360447016-0","type":"session_meta","updated_at_ms":1775360447016,"version":1}
+{"message":{"blocks":[{"text":"echo $ANTHROPIC_API_KEY","type":"text"}],"role":"user"},"type":"message"}
